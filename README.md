@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/year-202612020435.svg" alt="ved agwekar: my year, one line per day of commits, annotated">
+  <img src="assets/year-202612030908.svg" alt="ved agwekar: my year, one line per day of commits, annotated">
 </p>
 
 <p align="center">
